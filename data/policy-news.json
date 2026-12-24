@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:37:54+09:00",
+  "updated_at": "2026-12-24T19:21:37+09:00",
   "source": "대한민국 정부기관 공식 누리집",
   "agencies": [
     "재정경제부",
@@ -10,25 +10,25 @@
   "items": [
     {
       "agency": "교육부",
-      "title": "[카드뉴스] 2026 인공지능(AI) 분야 첨단산업 인재양성 부트캠프 라운드업 개최!",
-      "date": "2026-11-27",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?m=020201&s=moe&page=1&boardID=340&boardSeq=107900&lev=0&opType=N",
+      "title": "[카드뉴스] 햇빛이음학교 전국으로 확산!",
+      "date": "2026-12-24",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?m=020201&s=moe&page=1&boardID=340&boardSeq=108178&lev=0&opType=N",
       "topic": "교육·인재정책",
       "type": "카드뉴스"
     },
     {
       "agency": "교육부",
-      "title": "[카드뉴스] 수능 시험일 위급재난문자 놀라지 마세요!",
-      "date": "2026-11-27",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?m=020201&s=moe&page=1&boardID=340&boardSeq=107898&lev=0&opType=N",
+      "title": "[카드뉴스] 학교폭력 사안처리 제도 개선 방안",
+      "date": "2026-12-24",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?m=020201&s=moe&page=1&boardID=340&boardSeq=108177&lev=0&opType=N",
       "topic": "교육·인재정책",
       "type": "카드뉴스"
     },
     {
       "agency": "교육부",
-      "title": "[카드뉴스] 제3회 대학규제혁신 우수사례 공모전 수상작",
-      "date": "2026-11-27",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?m=020201&s=moe&page=1&boardID=340&boardSeq=107897&lev=0&opType=N",
+      "title": "[카드뉴스]AI 기반 진로·학업설계 상담 지원 'AI진로쌤'",
+      "date": "2026-12-24",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?m=020201&s=moe&page=1&boardID=340&boardSeq=108172&lev=0&opType=N",
       "topic": "교육·인재정책",
       "type": "카드뉴스"
     },
@@ -122,7 +122,6 @@
     }
   ],
   "errors": [
-    "재정경제부: RuntimeError: 목록에서 새 게시물을 찾지 못했습니다",
-    "교육부: RuntimeError: 목록에서 새 게시물을 찾지 못했습니다"
+    "재정경제부: RuntimeError: 목록에서 새 게시물을 찾지 못했습니다"
   ]
 }
